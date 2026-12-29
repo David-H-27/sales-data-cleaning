@@ -154,6 +154,27 @@ A final equivalence check confirmed that the processed information was preserved
 - Data export and reproducibility
 - Technical documentation
 
+## Installation & Usage
+
+### Requirements
+
+- Python 3.14
+- Jupyter Notebook or Visual Studio Code with the Jupyter extension
+
+### Installation
+
+Install the required dependencies using:
+
+```bash
+pip install -r requirements.txt
+```
+
+Open the notebook, select the appropriate Python environment and execute all cells sequentially.
+
+### Notebook Language
+
+The notebook is currently available in Portuguese. An English version will be added in a future update.
+
 ## Conclusion
 
 This project demonstrates a systematic approach to data preparation, combining exploratory analysis, problem-solving, data transformation and validation.
